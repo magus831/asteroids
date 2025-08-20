@@ -45,10 +45,11 @@ def main():
             if asteroid.collides_with(player):
                 print("Game over!")
                 sys.exit() 
+                
             for pew in pew_pew:
                 if asteroid.collides_with(pew):
                     pew.kill()
-                    asteroid.kill()
+                    asteroid.split()
 
         for pew in pew_pew:
             pew.draw(screen)
